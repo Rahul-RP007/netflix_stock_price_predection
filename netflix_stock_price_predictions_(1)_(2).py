@@ -202,10 +202,3 @@ forecast = result1.get_forecast(steps=365)
 forecast_value = forecast.predicted_mean
 forecast_value
 
-"""# Homework"""
-
-# Apply Sarima model here
-
-# Apply Sarimax model here   - Right now time till 11:35 am
-
-# Apply fb prophet model here
